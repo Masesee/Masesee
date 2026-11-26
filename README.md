@@ -3,7 +3,7 @@
 # Enoch Masese
 **Data Scientist, MLOps & Machine Learning Engineer**
 
-[LinkedIn](https://www.linkedin.com/in/enochmasese/) • [Web](https://masese-web.vercel.app/)  • [Email](mailto:maseseenoch@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/enochmasese/) • [Web](https://enochmasese.netlify.app/)  • [Email](mailto:maseseenoch@gmail.com)
 
 ---
 
